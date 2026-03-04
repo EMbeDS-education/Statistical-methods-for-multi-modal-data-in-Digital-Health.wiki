@@ -16,4 +16,4 @@ Our presentation material includes slides and executable python code
 
 
 - Jupyter notebooks: 
-  - [Introduction to Process-oriented Data Science and Process mining](https://github.com/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/raw/main/jupyter/jupyterNotebooks/M2_08IntroToProcessMining.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/blob/main/jupyter/jupyterNotebooks/M2_08IntroToProcessMining.ipynb)
+  - [Introduction to Process-oriented Data Science and Process mining](https://github.com/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/raw/main/jupyter/jupyterNotebooks/IntroToProcessMining.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/blob/main/jupyter/jupyterNotebooks/IntroToProcessMining.ipynb)
