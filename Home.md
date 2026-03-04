@@ -10,7 +10,8 @@ Our 4-hours class will include presentations and a hands-on session on a popular
 
 # Presentation material
 
-Our presentation material includes slides and executable python code
+Our presentation material includes slides and executable python code (_and a surprise you will see by the end of the class!)
+
 - Slides:
   - [Statistical methods for multi-modal data in Digital Health](https://github.com/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/raw/main/slides/Seghieri-Vandin4marzo2026.pdf)
   - [Slides on Disco tutorial](https://github.com/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/raw/main/slides/processMining/ProcessMiningTutorial.pdf) 
