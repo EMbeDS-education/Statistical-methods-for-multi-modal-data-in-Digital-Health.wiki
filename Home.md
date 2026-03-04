@@ -1,9 +1,12 @@
+# Overview
+
 This page contains material for the class 'Statistical methods for multi-modal data in
 Digital Health', by Chiara Seghieri and Andrea Vandin, held within the [Sant'Anna Seasonal School DS@SSSA_26](https://www.santannapisa.it/it/seasonalschool/DS-SSSA_2026-Data-Science-Artificial-Intelligence-Digital-Health)
 
 Our 4-hours class will include presentations and a hands-on session on a popular process-oriented data science tool 
 - [Fluxicon Disco](https://fluxicon.com/disco/)
 
+# Presentation material
 
 Our presentation material includes slides and executable python code
 - Slides:
