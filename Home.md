@@ -5,7 +5,7 @@ Digital Health', by Chiara Seghieri and Andrea Vandin, held within the [Sant'Ann
 
 
 - Slides:
-  - 
+  - [Statistical methods for multi-modal data in Digital Health](https://github.com/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/raw/main/slides/Seghieri-Vandin4marzo2026.pdf)
   - [Slides on Disco tutorial](https://github.com/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/raw/main/slides/processMining/ProcessMiningTutorial.pdf) 
     - [Compact version with only tool-related instructions](https://github.com/EMbeDS-education/Statistical-methods-for-multi-modal-data-in-Digital-Health/raw/main/slides/processMining/ProcessMiningTutorialShortx6.pdf)
   - Necessary CSV files
